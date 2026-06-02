@@ -1,0 +1,21 @@
+{
+  "persons": ["Ana", "Bruno", "Clara", "Diego"],
+
+  "cleaning_day": "Saturday",
+
+  "never_separate_chores": [
+    ["Ana", "Bruno"]
+  ],
+
+  "never_separate_cleaning": [
+    ["Clara", "Diego"]
+  ],
+
+  "human_rules": [
+    "- Whoever cooks does NOT have to do the dishes that day.",
+    "- Pets (feeding + litter) are always the responsible person's duty.",
+    "- If you swap days with someone, update the shared calendar and let everyone know.",
+    "- Cleaning day starts at 10:00 AM. Have your room tidy before then.",
+    "- Consumables (soap, sponges, trash bags) are a shared expense — keep the list on the fridge."
+  ]
+}
